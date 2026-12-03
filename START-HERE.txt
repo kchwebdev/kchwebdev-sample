@@ -1,0 +1,54 @@
+KchWebDev website
+=================
+
+This folder is the finished website. Everything is already written, linked
+and tested. Nothing needs to be installed or set up.
+
+LOOK AT IT
+----------
+Double-click  Preview.bat  and your browser opens the site.
+Close the black window when you are done looking.
+
+PUT IT ON THE INTERNET
+----------------------
+1. Go to  https://app.netlify.com/drop
+2. Drag the file  KchWebDev-Website.zip  onto that page. It sits next to this
+   folder, in the same place.
+3. It gives you a free web address ending in .netlify.app. That address is
+   live straight away and you can send it to anyone.
+
+You can do the same on any other web host: upload index.html, scrollcraft.css,
+scrollcraft.js and the assets folder. Those four things are the website.
+
+YOUR OWN NAME, SUCH AS kchwebdev.com
+------------------------------------
+Buy the name from a domain shop (for example Exabytes, Namecheap or Cloudflare),
+then add it inside the host's "Domains" settings. The host shows you the two
+settings to copy across. That is the only part that costs money each year.
+
+WHAT IS IN HERE
+---------------
+index.html          the page itself
+scrollcraft.css     its styling
+scrollcraft.js      the scrolling and animation
+assets              the logo, the tab icon and the link-preview picture
+Preview.bat         starts the preview on this computer (not part of the site)
+server.mjs          runs the preview (not part of the site)
+
+Do not rename index.html and do not move the assets folder. Everything else
+can be uploaded as it is.
+
+ALREADY DONE
+------------
+- WhatsApp 011 2832 0180 opens a chat with the message filled in.
+- Email goes to kchwebdev@gmail.com.
+- RM1,200, the RM500 deposit, and the AI-work note are on the page.
+- The logo you supplied is in the header, the closing section and the tab icon.
+- It works on phones, tablets and computers, and for people who turn off
+  animation.
+
+ONE SMALL THING LATER
+---------------------
+When the site has its real address, the picture that appears when the link is
+shared should point at that address. Until then the site works normally; only
+the shared picture may be missing in some apps.
